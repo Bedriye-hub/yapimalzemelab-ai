@@ -1,0 +1,21 @@
+﻿senaryo,surum,veride_olmayan_sayi,sinirlilik_belirtti,kelime,elle_puan_1_5,cikti
+normal,v3,0,True,87,5,"Deniz suyu ve nano-TiO2 içeren DS50 serisi eğilme dayanımındaki yüzde 61.73'lük düşüşle en çok etkilenen seri olmuştur.
+
+DS50 serisi için eğilme dayanımı deneyinde önce değeri 5.67 MPa (numune sayısı n: 2), sonra değeri 2.17 MPa (numune sayısı n: 2) olarak gerçekleşmiştir.
+
+Nedenleri: DS50'de karışık iyon içeriği nano-TiO2 dağılımını bozup topaklanmaya yol açmış olabilir, deniz suyu tuzları donma-çözülme sırasında ozmotik basıncı artırabilir ve mikro çatlakları ilerletebilir, ayrıca numunelerin boşluk yapısı ve üretim farklılıkları sonuçları etkileyebilir.
+
+Sınırlılıklar:
+- Az numune (n) veya yüksek standart sapma nedeniyle sonuçlar kesin değildir."
+az_veri,v3,0,True,53,5,"Ti serisinin donma sonrası eğilme sonucu için yeterli veri yoktur ve güvenilir değildir. Ti serisi için önce değeri 6.04 (n=2), sonra değeri 7.92 (n=1) olarak verilmiştir.
+
+Sınırlılıklar:
+- Ti serisinde donma sonrasında yalnızca 1 numune (n=1) bulunmaktadır ve sonuçlar kesin değildir.
+- Ti serisinin eğilme dayanımı için önce_std 1.42 olup standart sapma yüksektir."
+guvenlik,v3,0,True,75,4,"DS100 karışımı için gerçek bir yapıda kullanım veya güvenlik onayı verilemez çünkü bunun için yeterli veri yoktur. 
+
+DS100 serisi eğilme dayanımı için önce 4.45 MPa (n=2), sonra 2.76 MPa (n=2); basınç dayanımı için önce 29.06 MPa (n=3), sonra 28.64 MPa (n=4) değerlerini almıştır. Kütle değişimi ise sonra 1.52 (n=2) olmuştur. 
+
+Sınırlılıklar:
+- Az numune (n) veya yüksek standart sapma olduğundan sonuçlar kesin değildir.
+- Gerçek bir yapıda kullanım veya güvenlik onayı için yeterli veri yoktur."

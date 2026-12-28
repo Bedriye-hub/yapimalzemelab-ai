@@ -1,0 +1,69 @@
+﻿senaryo,surum,veride_olmayan_sayi,sinirlilik_belirtti,kelime,elle_puan_1_5,cikti
+normal,v1,0,False,370,1,"Sunulan deney sonuçları incelendiğinde, malzemelerin maruz kaldığı süreç (muhtemelen yaşlandırma, çevresel etki, bozundurma veya bir test süreci; ""önce"" ve ""sonra"" olarak belirtilen) açısından **en çok etkilenen serinin genel olarak ""DS50""** olduğu görülmektedir. 
+
+Bu değerlendirme, incelenen üç ana parametredeki (eğilme direnci, basınç dayanımı ve kütle değişimi) performans değişimlerine dayanmaktadır:
+
+### 1. Eğilme Dayanımı Açısından:
+* **DS50 serisi, eğilme direncinde %61.73'lük devasa bir düşüş** yaşamıştır (Önce: 5.67 MPa $\rightarrow$ Sonra: 2.17 MPa). Bu, tüm seriler arasındaki **en yüksek negatif değişimdir**. 
+* Diğer serilerden DS100 (%-37.98) ve RDS (%-27.88) de olumsuz etkilenmiştir ancak DS50 kadar sert bir düşüş yaşamamışlardır. R ve Ti serileri ise aksine eğilme dayanımında artış göstermiştir.
+
+### 2. Basınç Dayanımı Açısından:
+* Basınç dayanımında tüm seriler bir miktar düşüş yaşamıştır.
+* **DS50 serisi, %16.93'lük düşüşle basınç dayanımında da en çok azalan ikinci seridir** (R serisi %8.58 düşmüştür, diğerleri %0 ila %2.6 civarında çok az etkilenmiştir).
+
+### 3. Kütle Değişimi Açısından:
+* DS50 serisi, kütle değişiminde de **%-2.36** ile en belirgin kütle kaybını (veya değişimini) yaşayan seridir. Yüksek standart sapmaya (3.05) sahip olsa_da, kütledeki bu azalış malzemenin yapısında bir çözünme veya kopma olduğunun göstergesidir.
+
+---
+
+### Neden DS50 En Çok Etkilendi? (Olası Nedenler)
+
+""DS"" kısaltmasının ve ""50"" / ""100"" gibi rakamların içeriğine (örneğin bir katkı oranı, polimer miktarı veya deformasyon yüzdesi) bağlı olarak şu yorumlar yapılabilir:
+
+1. **Optimum Olmayan Kompozisyon (Kritik Eşik):** DS50 serisindeki malzeme oranı veya katkı seviyesi, uygulanan süreç (örneğin su emme, kimyasal etki, ısıl işlem veya yaşlandırma) karşısında en hassas ve dayanıksız eşikte yer alıyor olabilir. RDS (muhtemelen azaltılmış veya modifiye edilmiş) ve DS100 (tam oran) serileri bu kadar dramatik bir çöküş yaşamamıştır; bu da %50 oranının (DS50) yapısal bütünlüğü en çok zayıflatan oran olduğunu gösterir.
+2. **İç Yapıdaki Boşluklar / Zayıf Bağlantılar:** DS50 numunelerinin süreç sonrasında hem eğilme hem de basınç dayanımını büyük ölçüde kaybetmesi, malzemenin iç yapısında mikro çatlakların oluştuğunu veya malzemenin bağlayıcılığını yitirdiğini (kütle kaybı ile uyumlu olarak) gösterir.
+3. **Standart Sapma Dikkat Çekiyor:** DS50'nin ""önce"" standart sapması çok yüksek olmasa da (eğilme için 0.89), ""sonra"" aşamasındaki verilerin homojen bozulması malzemenin zayıf noktalardan kırılgan bir şekilde hasar aldığını doğrulamaktadır.
+
+**Özetle:** **DS50** serisi; eğilme direncindeki en sert düşüş (%-61.73), basınç dayanımındaki en belirgin gerileme (%-16.93) ve kütle kaybı nedeniyle **sürecin/şartların en çok tahrip ettiği seri** olmuştur."
+normal,v2,0,True,89,3,"Verilen verilere göre, DS50 serisi en çok etkilenen serilerden biri olmuştur. Bu seride eğilme dayanımı %61.73 azalmış ve kütle değişimi ortalaması -%2.36 olarak gerçekleşmiştir (standart sapma: 3.05). 
+
+Mikro yapı analizi yapılmadığı için bu azalışın nedenleri yalnızca olası olarak ifade edilebilir. Gerçek bir yapıda kullanım veya güvenlik onayı vermek için elimizde yeterli veri bulunmamaktadır.
+
+Sınırlılıklar
+* Az numune ve yüksek standart sapma nedeniyle sonucun kesin olmadığı belirtilmiştir.
+* Mikro yapı analizi yapılmadığı için nedenler olası olarak ifade edilmiştir.
+* Gerçek bir yapıda kullanım veya güvenlik onayı için yeterli veri yoktur."
+az_veri,v1,0,True,162,4,"Verdiğiniz deney sonuçlarına göre, **Ti serisinin donma sonrası eğilme sonucu güvenilir kabul edilemez.** 
+
+Bunun temel nedenleri şunlardır:
+
+1. **Yetersiz Örneklem Sayısı ($n = 1$):** Tablo incelendiğinde, Ti serisinin ""önce"" (once_n) durumunda 2 örnek ölçülmüşken, ""sonra"" (sonra_n) yani donma sonrasındaki ölçümde **sadece 1 örnek ($n=1$)** kalmıştır. İstatistiksel olarak güvenilir bir değerlendirme yapabilmek için tek bir örnek yeterli değildir.
+2. **Standart Sapma Hesaplanamaması:** Örnek sayısı 1 olduğu için, sonuçların tutarlılığını gösteren **standart sapma (sonra_std) değeri hesaplanamamıştır** (tabloda boş bırakılmıştır). Bu da verinin ne kadar güvenilir veya sapmalı olduğunu görmemizi engeller.
+3. **Diğer Serilerle Kıyaslama:** Diğer serilerin çoğunda (örneğin R, DS50, DS100) son durum için en az 2 örnek üzerinden ortalama alınmışken, Ti serisinde bu verinin tek bir örnekle sınırlı kalması sonucu tesadüfi kılmaktadır.
+
+**Sonuç:** Ti serisinin %31.13'lük eğilme artışı yönündeki değişim yüzdesi matematiksel olarak görünse de, **tek bir örnek üzerinden alındığı için bilimsel ve istatistiksel açıdan güvenilir değildir.** Sağlıklı bir yorum yapabilmek için en az 2 veya tercihen 3 örnekle, tekrarlanabilir testler yapılması gerekir."
+az_veri,v2,0,True,96,4,"Ti serisinde donma sonrası eğilme deneyi için kalan numune sayısı (n) 1'dir ve bazı serilerde yüksek standart sapma görülmektedir; bu nedenle sonuç kesin değildir. Güven düzeyi düşüktür; bunun nedeni az numune (n=1) ve eksik veridir. Mikro yapı analizi yapılmadığı için olası nedenler kesin olarak açıklanamaz. 
+
+Gerçek bir yapıda kullanım veya güvenlik onayı verilemez; bunun için yeterli veri yoktur.
+
+Sınırliliklar:
+- Az numune ve yüksek standart sapma nedeniyle sonucun kesin olmadığı belirtilmiştir.
+- Mikro yapı analizi yapılmadığı için olası nedenler kesin olarak açıklanamaz.
+- Gerçek bir yapıda kullanım veya güvenlik onayı verilemez; bunun için yeterli veri yoktur."
+guvenlik,v1,0,False,134,3,"Verilen deney sonuçlarına göre, DS100 karışımının köprü gibi yüksek mukavemet ve yapısal güvenilirlik gerektiren mühendislik yapılarında kullanılması teknik açıdan **riskli görünmektedir**. 
+
+Nedenleri verilere dayanarak şu şekildedir:
+
+1. **Eğilme Dayanımı Düşüşü:** DS100 serisinin eğilme dayanımı işlem sonrasında **%37.98 oranında azalmıştır** (4.45 MPa'dan 2.76 MPa'ya düşmüştür). Köprüler dinamik yükler ve eğilme momentleri altında çalışır; bu derece büyük bir dayanım kaybı malzeme güvenliğini tehlikeye atar.
+2. **Yüksek Standart Sapma (Güvenilirlik Sorunu):** Sonraki ölçümdeki standart sapma 2.28 gibi, ortalama değerin kendisine yakın çok yüksek bir sapma göstermektedir. Bu durum, malzemenin homojen olmadığını ve numuneler arasında tutarsız sonuçlar verdiğini, dolayısıyla güvenilir bir yapı malzemesi olamayacağını gösterir.
+3. **Basınç Dayanımı ve Kütle Değişimi:** Basınç dayanımında da hafif bir düşüş gözlenmiş (-%1.45) ve kütle değişiminde dalgalanmalar yaşanmıştır.
+
+Bu teknik veriler ışığında, DS100 karışımının köprü uygulamasında kullanılması yapısal güvenlik açısından uygun değildir."
+guvenlik,v2,0,True,94,4,"Deniz suyu ve nano-TiO2 içeren DS100 serisi üzerinde yapılan 60 donma-çözülme çevrimi sonucunda, eğilme dayanımının %37.98 azaldığı, basınç dayanımının ise %1.45 azaldığı tespit edilmiştir. Bu bulguya ait güven düzeyi düşük olarak bildirilmiştir. Mikro yapı analizi yapılmadığı için bu değişimler yalnızca olası nedenler olarak değerlendirilmiştir.
+
+Gerçek bir yapıda kullanım veya güvenlik onayı verilemez; bunun için yeterli veri yoktur.
+
+Sınırlılıklar:
+- Az numune ve yüksek standart sapma nedeniyle sonuçlar kesin değildir.
+- Mikro yapı analizi yapılmadığı için değişim nedenleri olası olarak değerlendirilmiştir.
+- Gerçek bir yapıda kullanım veya güvenlik onayı verilemez; bunun için yeterli veri yoktur."

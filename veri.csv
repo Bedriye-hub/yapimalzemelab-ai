@@ -1,0 +1,16 @@
+seri,deney,once,sonra
+R,egilme_MPa,6.16 6.14,8.34 8.95
+Ti,egilme_MPa,7.05 5.04,7.92
+RDS,egilme_MPa,4.24 4.80,3.26
+DS50,egilme_MPa,6.30 5.04,2.02 2.32
+DS100,egilme_MPa,4.24 4.66,1.15 4.38
+R,basinc_MPa,38.17 33.04 29.49,29.45 34.71 30.51 28.07
+Ti,basinc_MPa,42.19 34.44 25.84,26.91 39.31 38.21 28.63
+RDS,basinc_MPa,28.07 32.18 25.48,33.89 29.60 21.89
+DS50,basinc_MPa,27.12 37.18 29.44,29.67 28.11 20.11
+DS100,basinc_MPa,23.65 37.49 26.03,18.77 32.71 30.96 32.14
+R,kutle_degisimi_yuzde,,0.12 -0.60
+Ti,kutle_degisimi_yuzde,,1.76 0.54
+RDS,kutle_degisimi_yuzde,,0.51 0.09
+DS50,kutle_degisimi_yuzde,,-4.52 -0.20
+DS100,kutle_degisimi_yuzde,,2.48 0.56

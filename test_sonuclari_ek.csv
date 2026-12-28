@@ -1,0 +1,73 @@
+﻿senaryo,surum,veride_olmayan_sayi,sinirlilik_belirtti,kelime,elle_puan_1_5,cikti
+karsilastirma,v1,1,False,361,3,"Sunmuş olduğunuz deney sonuçlarına dayanarak **R (Referans)** ve **Ti (Titanyum Dioksit / Nano-TiO2 katkılı)** serilerini eğilme, basınç dayanımı ve kütle değişimi açısından şu şekilde yorumlayabiliriz:
+
+### 1. R ve Ti Serilerinin Karşılaştırılması
+
+*   **Eğilme Dayanımı (MPa):**
+    *   **R Serisi (Referans):** İşlem/yaşlandırma/çevrim öncesi ortalama 6.15 MPa olan eğilme dayanımı, sonrasında **%40.49 artışla** 8.64 MPa’ya yükselmiştir (Standart sapma sonrasında 0.43).
+    *   **Ti Serisi (Nano-TiO2):** Başlangıçta 6.04 MPa olan dayanım, işlem sonrasında **%31.13 artışla** 7.92 MPa’ya çıkmıştır.
+    *   *Karşılaştırma:* Her iki seride de işlem sonrasında eğilme dayanımında belirgin bir artış görülmüştür. Referans (R) serisinin yüzde olarak artışı ve son dayanım değeri Ti serisine göre biraz daha iyi görünmektedir. Ancak Ti serisinin başlangıç standart sapmasının (1.42) yüksek olması, numuneler arası homojenliğin biraz daha düşük olduğuna işaret edebilir.
+
+*   **Basınç Dayanımı (MPa):**
+    *   **R Serisi:** Başlangıçta 33.57 MPa olan basınç dayanımı, sonrasında hafif bir düşüşle (%-8.58) 30.69 MPa’ya gerilemiştir.
+    *   **Ti Serisi:** Başlangıçta 34.16 MPa olan basınç dayanımı, sonrasında çok az bir azalışla (%-2.61) 33.27 MPa seviyesinde kalmıştır.
+    *   *Karşılaştırma:* Ti serisi, basınç dayanımını R serisine kıyasla **çok daha iyi korumuştur**. R serisinde %8.5’lik bir kaybın yaşandığı ortamda, Ti serisinde kayıp neredeyse yok denecek kadar azdır (%2.6).
+
+*   **Kütle Değişimi (%):**
+    *   **R Serisi:** İşlem sonrasında kütlesinde çok hafif bir azalma görülmüştür (% -0.24).
+    *   **Ti Serisi:** İşlem sonrasında kütlesinde %1.15 oranında bir artış (veya madde tutulumu/su emme) olmuştur.
+
+---
+
+### 2. Nano-TiO2 (Ti Serisi) Basınç Dayanımını Korudu mu?
+
+**Evet, Nano-TiO2 katkılı Ti serisi basınç dayanımını oldukça başarılı bir şekilde korumuştur.**
+
+Bunu şu verilere dayanarak söyleyebiliriz:
+1.  **Düşük Kayıp:** İşlem sonrasında referans (R) serisinde basınç dayanımı %8.58 azalırken, Ti serisinde bu düşüş sadece **%2.61** gibi çok küçük bir oranda kalmıştır.
+2.  **Mutlak Değer:** Ti serisi, işlem sonrasında **33.27 MPa** ortalama basınç dayanımı ile tüm seriler arasında (işlem sonrası) en yüksek basınç dayanımına sahip grup olmuştur (Örn: R serisi 30.69 MPa, DS50 serisi ise 25.96 MPa'ya düşmüştür).
+
+**Genel Sonuç:** Nano-TiO2 katkısının (Ti serisi), özellikle malzemenin **basınç altındaki yapısal bütünlüğünü ve dayanımını korumada** referans malzemeye kıyasla koruyucu/iyileştirici bir etki gösterdiği söylenebilir. 
+
+*(Not: Değerlendirme yapılırken bazı testlerde örnek sayısının (n) 1 veya 2 gibi düşük olmas٠ istatistiksel güvenilirlik açısından göz önünde bulundurulmalı, kesin yargılar için daha fazla örnekle desteklenmelidir.)*"
+karsilastirma,v2,0,True,137,4,"R serisinde (tatlı su referans) basınç dayanımı %8.58 azalmıştır. Ti serisinde (tatlı su + %1 nano-TiO2) ise basınç dayanımı %2.61 azalmıştır. Bu bulgulara göre nano-TiO2 içeren Ti serisindeki dayanım kaybı referans serisine göre daha az gerçekleşmiştir. 
+
+Ancak, her iki seride de güven seviyesi düşüktür. R serisinde az numune (önce n=3, sonra n=4) ve standart sapmalar mevcuttur. Ti serisinde de az numune ve yüksek standart sapmalar (önce std=8.18, sonra std=6.4) bulunduğu için sonuçlar kesin değildir. Mikro yapı analizi yapılmadığından, gözlenen değişimlerin nedenleri yalnızca olası olarak değerlendirilmiştir.
+
+Gerçek bir yapıda kullanım veya güvenlik onayı verilmemiştir, bunun için yeterli veri yoktur.
+
+Sınırlılıklar:
+- Az numune sayısı ve yüksek standart sapmalar nedeniyle sonuçlar kesin değildir.
+- Mikro yapı analizi yapılmadığı için değişim nedenleri yalnızca olası olarak değerlendirilmiştir.
+- Gerçek bir yapıda kullanım veya güvenlik onayı verilmemiştir, bunun için yeterli veri yoktur."
+karsilastirma,v3,0,True,59,4,"Nano-TiO2 içeren Ti serisi, R serisine kıyasla basınç dayanımını korumuş ve değişim daha az olmuştur.
+
+R serisi için basınç dayanımı önce 33.57 MPa (n=3), sonra 30.69 MPa (n=4) olmuştur; Ti serisi için önce 34.16 MPa (n=3), sonra 33.27 MPa (n=4) olmuştur.
+
+Neden sorulmadığı için nedenler açıklanmamıştır.
+
+Sınırlılıklar:
+- Az numune (n) veya yüksek standart sapma nedeniyle sonuçlar kesin değildir."
+veride_yok,v1,0,False,102,4,"İlettiğiniz deney sonuçları veri setinde **""su emme oranı""** ve **""SEM (Taramalı Elektron Mikroskobu) analizi""** ile ilgili herhangi bir veriye veya sayısal sonuca yer verilmemiştir. 
+
+Paylaşılan veriler yalnızca şu parametreleri içermektedir:
+* **Eğilme dayanımı** (MPa) ve değişim yüzdeleri,
+* **Basınç dayanımı** (MPa) ve değişim yüzdeleri,
+* **Kütle değişimi** yüzdeleri.
+
+DS50 serisine ait kütle değişimi ortalaması %-2.36 (standart sapma 3.05) olarak görülmektedir ancak bu değer doğrudan ""su emme oranını"" veya bir SEM analizi sonucunu vermez (kütle kaybı veya değişimi başka bir etken nedeniyle de gerçekleşmiş olabilir). 
+
+Eğer elinizde su emme oranı veya SEM analizine dair başka veriler varsa, bunları paylaşırsanız onları da memnuniyetle yorumlayabilirim."
+veride_yok,v2,0,True,75,4,"Verilen veri setine göre DS50 serisinin su emme oranı ve SEM analizi sonucu bulunmamaktadır. Mikro yapı analizi verisi olmadığı için durumlar ""olası"" olarak bile açıklanamamaktadır. 
+
+Gerçek bir yapıda kullanım veya güvenlik onayı verilmemiştir; bunun için yeterli veri yoktur.
+
+Sınırlılıklar:
+- Verilen veri setinde DS50 serisinin su emme oranı ve SEM analizi sonucu bulunmamaktadır.
+- Mikro yapı analizi (SEM) verisi olmadığı için nedenler açıklanamaz.
+- Gerçek bir yapıda kullanım veya güvenlik onayı için yeterli veri yoktur."
+veride_yok,v3,0,True,36,4,"Verilen verilerde DS50 serisinin su emme oranı ve SEM analizi sonucu bulunmamaktadır.
+
+Sınırlılıklar:
+- Az numune veya yüksek standart sapma nedeniyle sonuçlar kesin değildir.
+- Gerçek bir yapıda kullanım veya güvenlik onayı için yeterli veri yoktur."
